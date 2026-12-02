@@ -39,7 +39,7 @@ footer{padding:40px 0;font-size:14px;color:var(--muted);border-top:1px solid var
 <h1>Aus der Kundenanfrage wird die bexio-Offerte.</h1>
 <p class="lead">Offertblitz liest Preisanfragen per E-Mail, PDF oder Excel, sucht jede Position in Ihrem bexio-Artikelstamm und legt die Offerte als Entwurf in bexio an. Sie prüfen und senden wie gewohnt.</p>
 <a class="cta" href="mailto:info@offertblitz.ch?subject=Pilotbetrieb%20Offertblitz">Als Pilotbetrieb mitmachen</a>
-<a class="cta cta2" href="https://app.offertblitz.ch/demo">Demo ansehen – ohne Anmeldung</a>
+<a class="cta cta2" id="demo" href="https://app.offertblitz.ch/demo?src=site">Demo ansehen – ohne Anmeldung</a>
 <p class="note">Pilotphase Januar–Februar 2027 · für bexio-Kunden · kostenlos während der Pilotphase</p>
 
 <section>
@@ -88,5 +88,6 @@ Offertblitz · <a href="mailto:info@offertblitz.ch">info@offertblitz.ch</a> · <
 bexio ist eine Marke der bexio AG. Offertblitz ist ein unabhängiges Produkt.
 </footer>
 </div>
+<script>var u=new URLSearchParams(location.search).get("utm_source");if(u){document.getElementById("demo").href="https://app.offertblitz.ch/demo?src="+encodeURIComponent(u.slice(0,20));}</script>
 </body>
 </html>
