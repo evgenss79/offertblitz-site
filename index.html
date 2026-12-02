@@ -14,6 +14,9 @@ h1{font-size:40px;line-height:1.15;margin:40px 0 16px;letter-spacing:-1px}
 .lead{font-size:20px;color:var(--muted);max-width:640px}
 .cta{display:inline-block;margin:24px 0 8px;padding:14px 22px;background:var(--ink);color:#fff;border-radius:10px;text-decoration:none;font-weight:600}
 .note{font-size:14px;color:var(--muted)}
+.cta2{background:#fff;color:var(--ink);border:2px solid var(--ink);margin-left:10px}
+.video{width:100%;border-radius:12px;border:1px solid var(--line);background:#14213d}
+@media(max-width:720px){.cta2{margin-left:0}}
 section{padding:48px 0;border-top:1px solid var(--line)}
 h2{font-size:26px;margin:0 0 20px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -36,7 +39,16 @@ footer{padding:40px 0;font-size:14px;color:var(--muted);border-top:1px solid var
 <h1>Aus der Kundenanfrage wird die bexio-Offerte.</h1>
 <p class="lead">Offertblitz liest Preisanfragen per E-Mail, PDF oder Excel, sucht jede Position in Ihrem bexio-Artikelstamm und legt die Offerte als Entwurf in bexio an. Sie prüfen und senden wie gewohnt.</p>
 <a class="cta" href="mailto:info@offertblitz.ch?subject=Pilotbetrieb%20Offertblitz">Als Pilotbetrieb mitmachen</a>
+<a class="cta cta2" href="https://app.offertblitz.ch/demo">Demo ansehen – ohne Anmeldung</a>
 <p class="note">Pilotphase Januar–Februar 2027 · für bexio-Kunden · kostenlos während der Pilotphase</p>
+
+<section>
+<h2>In 30 Sekunden gezeigt</h2>
+<video class="video" controls muted playsinline preload="metadata" poster="offertblitz-demo.jpg">
+<source src="offertblitz-demo.mp4" type="video/mp4">
+</video>
+<p class="note">Demo mit Testdaten: Anfrage einfügen → Positionen werden Ihren Artikeln zugeordnet → Offerte als Entwurf in bexio.</p>
+</section>
 
 <section>
 <h2>So funktioniert es</h2>
